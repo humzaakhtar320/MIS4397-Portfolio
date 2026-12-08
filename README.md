@@ -24,5 +24,18 @@ Yasir and Humza Intro to AI midterm project, MIS4397:
 Problem Statement: As the oligarchy and plutocracy continue to gain influence over mainstream media, we never know which headlines to take at face value, or which we should be skeptical of. As students looking to enter the work force, we want to be sure if industry experts believe that AI is a bubble, or if a job replacement is upcoming, as well as how we should prepare. 
 Solutions: Deep research into situations regarding the Anthropic whistleblower, OpenAI news, and Hugging Face incident have symbols of potential ulterior motives that readers should be aware of, although we will never know for sure and should not downplay any story at face value. 
 Limitations: Access to industry experts and insider knowledge was limited. 
-Key contributors: Yasir Akhter
+Key contributors: Yasir Akhter.
+
+MIS4378 Project 5
+Problem Statement: Evaluate the future of vibe coding as it pertains to employment in the SWE profession. 
+Solutions: Diversify skillsets, learn raw coding logic language that allows one to debug vibe coded errors. 
+Limitations: No limitations in this project.
+Key contributors: Daniyaal Sami, Ray Licon, Chelsea Pittman, Bryant Barnes, Simon Simon. 
+
+MIS 4378, 11-26 project
+Problem Statement: Discuss and evaluate various supply chain failures as they apply to MIS related failures such as CRM and ERP failures.
+Solution: Identify the key cause of such failures being a lack of bandwith and organizational needs assessment before transitions.
+Limitations: No limitations in this project. 
+Key contributors: Daniyaal Sami, Ray Licon, Chelsea Pittman, Bryant Barnes, Simon Simon. 
+
 
